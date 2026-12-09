@@ -1,7 +1,7 @@
 // Home by Home plan scrolly for asset managers. Data comes from am_data.js (built by build_am_data.py).
 const A = AM;
 const MOBILE = matchMedia('(max-width:900px)').matches;
-const TILE = 'https://api.maptiler.com/maps/positron/{z}/{x}/{y}.png?key=tDhHlbfxdvJqCNl4l8ZN';
+const TILE = 'https://api.maptiler.com/maps/positron/{z}/{x}/{y}.png?key=dORkc5HtD81Gw9K1lVzV';
 const TILE_ATTR = '&copy; <a href="https://www.maptiler.com/copyright/">MapTiler</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 const BAND_COL = ['#2E8B67', '#F2B33D', '#C95C3A'];          // green · amber · red
 const BASE_COL = '#9AA5A0';
